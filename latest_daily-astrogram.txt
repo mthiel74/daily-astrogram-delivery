@@ -2,38 +2,38 @@ Quantity	Value
 Location	Scotland, United Kingdom (approximate)
 Coordinates	57.2 N, 2.3 W (approx.)
 Location source	approximate (rounded to ~10 km for privacy)
-Date	2026-12-23
-Sunrise	2026-12-23 08:47 BST
+Date	2026-12-24
+Sunrise	2026-12-24 08:48 BST
 Sunrise bearing	135.2 deg (SE)
-Solar noon	2026-12-23 13:08 BST
+Solar noon	2026-12-24 13:09 BST
 Solar noon altitude	9.5 deg
-Solar noon azimuth	180.0 deg (S)
-Sunset	2026-12-23 15:28 BST
+Solar noon azimuth	180.1 deg (S)
+Sunset	2026-12-24 15:29 BST
 Sunset bearing	224.8 deg (SW)
 Day length	6 h 41 min
-Planet/asterism positions shown at	2026-12-23 15:58 BST
+Planet/asterism positions shown at	2026-12-24 15:59 BST
 
 Hiker brief	Value
 Magnetic declination	-0.1 deg (west)
 Compass note	small locally; still set compass/map declination if navigating precisely
-Civil twilight	2026-12-23 08:56 BST to 2026-12-23 17:22 BST
-Nautical twilight	2026-12-23 08:08 BST to 2026-12-23 18:12 BST
-Astronomical twilight	2026-12-23 07:20 BST to 2026-12-23 18:58 BST
-Suggested daylight turnaround	2026-12-23 13:58 BST (90 min before sunset)
-Moon phase value	98.0%
-Moon at evening sky time	54.0 deg (NE), elevation 9.4 deg
-Moonrise / moonset	2026-12-23 15:10 BST / 2026-12-23 10:00 BST
-Current weather	conditions unavailable, 4.0 deg C
-Forecast min / max temp	3.4 deg C / 10.1 deg C
+Civil twilight	2026-12-24 08:56 BST to 2026-12-24 17:22 BST
+Nautical twilight	2026-12-24 08:08 BST to 2026-12-24 18:12 BST
+Astronomical twilight	2026-12-24 07:20 BST to 2026-12-24 18:58 BST
+Suggested daylight turnaround	2026-12-24 13:59 BST (90 min before sunset)
+Moon phase value	99.9%
+Moon at evening sky time	41.8 deg (NE), elevation 1.9 deg
+Moonrise / moonset	2026-12-24 16:40 BST / 2026-12-24 11:00 BST
+Current weather	conditions unavailable, 7.0 deg C
+Forecast min / max temp	5.2 deg C / 10.5 deg C
 Rain next 24h	0.0 mm
-Wind next 24h	max 36.4 km/h from SSW
-Humidity / cloud	76.4% mean humidity; 0.0% max cloud
-Tides nearest coast	Aberdeen (14.8 km to station): High 23:54 BST (4.2 m); Low 06:07 BST (1.0 m); High 12:24 BST (4.2 m); Low 18:33 BST (0.9 m)
+Wind next 24h	max 18.8 km/h from WSW
+Humidity / cloud	92.5% mean humidity; 0.0% max cloud
+Tides nearest coast	Aberdeen (14.8 km to station): High 00:50 BST (4.3 m); Low 06:54 BST (1.0 m); High 13:11 BST (4.4 m); Low 19:22 BST (0.7 m)
 Foraging caution	possible seasonal plants include nettle, dandelion, sorrel, chickweed, wild garlic; do not eat without positive ID and lookalike check
 
 Planet	Time	Bearing	Elevation	Status
-Venus	2026-12-23 15:58 BST	275.8 deg (W)	-19.6 deg	below horizon
-Jupiter	2026-12-23 15:58 BST	0.2 deg (N)	-19.3 deg	below horizon
+Venus	2026-12-24 15:59 BST	275.9 deg (W)	-19.9 deg	below horizon
+Jupiter	2026-12-24 15:59 BST	1.5 deg (N)	-19.3 deg	below horizon
 
 Asterism / constellation	Status
 Big Dipper / Ursa Major	at least partly above horizon
